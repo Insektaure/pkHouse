@@ -6,6 +6,73 @@ A local bank system for Pokemon games on Nintendo Switch. Move Pokemon between y
 
 Questions, bug reports and feature ideas are welcome on the [Discord](https://discord.gg/w8jSEJzZzG).
 
+## Table of Contents
+
+<table>
+<tr>
+<td valign="top">
+
+- [Disclaimer](#disclaimer)
+- [Supported Games](#supported-games)
+- [Features](#features)
+  - [Profile Selection](#profile-selection)
+  - [Game Selection](#game-selection)
+  - [Two-Panel Box Viewer](#two-panel-box-viewer)
+  - [View All Banks](#view-all-banks)
+  - [Pick & Place](#pick--place)
+  - [Multi-Select](#multi-select)
+  - [Box View](#box-view)
+  - [Pokemon Details](#pokemon-details)
+  - [Bank System](#bank-system)
+  - [Backup System](#backup-system)
+  - [Restoring a backup](#restoring-a-backup)
+  - [Themes](#themes)
+  - [Language](#language)
+  - [Search / Filter](#search--filter)
+
+</td>
+<td valign="top">
+
+- [Features *(continued)*](#features)
+  - [Wondercard Injection](#wondercard-injection)
+  - [Export Pokemon](#export-pokemon)
+  - [Pokemon Cards](#pokemon-cards)
+    - [The QR code](#the-qr-code)
+  - [Importing Cards](#importing-cards)
+    - [Card Validation](#card-validation)
+  - [Pokedex Auto-Registration](#pokedex-auto-registration)
+  - [Handling Trainer Updates](#handling-trainer-updates)
+  - [Online GTS](#online-gts)
+    - [Legality](#legality)
+    - [Your identity on the board](#your-identity-on-the-board)
+  - [Phone view](#phone-view)
+  - [Updates](#updates)
+  - [Quitting](#quitting)
+  - [LED Activity Indicator](#led-activity-indicator)
+  - [Save Integrity](#save-integrity)
+
+</td>
+<td valign="top">
+
+- [Building](#building)
+  - [Prerequisites](#prerequisites)
+  - [Build](#build)
+  - [Running](#running)
+- [Screenshots](#screenshots)
+  - [Getting in](#getting-in)
+  - [Backups](#backups)
+  - [Banks](#banks)
+  - [Moving Pokemon](#moving-pokemon)
+  - [Search, wondercards and cards](#search-wondercards-and-cards)
+  - [Menu and About](#menu-and-about)
+  - [The online GTS](#the-online-gts)
+  - [Phone view](#phone-view-1)
+- [Credits](#credits)
+
+</td>
+</tr>
+</table>
+
 ## Disclaimer
 
 This software is provided "as-is" without any warranty.\

@@ -87,7 +87,7 @@ static constexpr WC9DateEntry WC9Gifts[] = {
     {   70, 2025, 10, 31, 2027,  2,  1, 0}, // PokéCenter Fidough Birthday Gift
     {  526, 2025, 11, 21, 2025, 12,  1, 0}, // LAIC 2026 Federico Camporesi's Whimsicott
     {  527, 2026,  2, 12, 2026,  2, 21, 0}, // EUIC 2026 Yuma Kinugawa's Hisuian Typhlosion
-    {   72, 2026, 11,  1, 2028,  2,  1, 0}, // PokéCenter Fidough Birthday Gift (Extension)
+    {   72, 2026, 10, 31, 2028,  2,  1, 0}, // PokéCenter Fidough Birthday Gift (Extension)
 
     // HOME 3.0.0+ gifts (open-ended)
     { 9021, 2023,  5, 30,    0,  0,  0, 0}, // Hidden Ability Sprigatito
@@ -166,10 +166,10 @@ static constexpr WA9DateEntry WA9Gifts[] = {
     {  101, 2025, 10, 31, 2027,  2,  1, 0}, // PokéCenter Audino Birthday Gift
     { 1607, 2025, 12,  9, 2026,  1, 20, 0}, // Alpha Charizard
     { 1615, 2026, 10, 28, 2026, 11, 19, 0}, // Spewpa
-    {  105, 2026, 11,  1, 2028,  2,  1, 0}, // PokéCenter Audino Birthday Gift (Extension)
+    {  105, 2026, 10, 31, 2028,  2,  1, 0}, // PokéCenter Audino Birthday Gift (Extension)
     { 1616, 2026, 11,  5, 2027,  2, 26, 0}, // Poké Ball Vivillon
     { 1613, 2026, 11, 12, 2027,  1,  8, 0}, // Shiny Xerneas
-    //{  -1, 2026, 12, 10, 2027, 2, 4, 0}, // Shiny Yveltal
+    { 1614, 2026, 12, 10, 2027,  2,  4, 0}, // Shiny Yveltal
     {  603, 2026,  8, 28,    0,  0,  0, 0}, // WCS 2026 Greninja (still redeemable)
     { 9031, 2026,  4,  2,    0,  0,  0, 0}, // Alpha Chikorita
     { 9032, 2026,  4,  2,    0,  0,  0, 0}, // Alpha Tepig

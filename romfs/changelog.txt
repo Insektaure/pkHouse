@@ -1,3 +1,15 @@
+## Version 2.3.6 (2026-12-23)
+### Wondercards
+
+Added:
+
+- Legends: Z-A: 1614 Shiny Yveltal
+
+Fixed:
+
+- Scarlet / Violet: 0072 PokéCenter Fidough Birthday Gift (Extension) got a met date one day late
+- Legends: Z-A: 0105 PokéCenter Audino Birthday Gift (Extension) got a met date one day late
+
 ## Version 2.3.5 (2026-11-14)
 ### Wondercards
 
@@ -30,7 +42,7 @@ Pokemon in an alternate form no longer show the base sprite.
 - Fixed: Galarian Darmanitan showed Zen Mode, West Sea Shellos / Gastrodon showed East Sea, Icy Snow Vivillon showed Meadow, Neutral Xerneas showed Active
 - Shiny sprites added for the forms that have one
 
-A form without a sprite of its own shows the species' usual sprite instead. That is expected, it has always worked that way.
+A form without a sprite of its own shows the species' usual sprite instead (has always worked that way).
 
 ## Version 2.3.2 (2026-11-08)
 ### Sort & tidy
